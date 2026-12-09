@@ -5,7 +5,7 @@
 Engenheiro full-stack de Curitiba, trabalhando com **TypeScript, .NET, infraestrutura e DevOps**. Construo e opero produtos SaaS de ponta a ponta: APIs, mensageria em tempo real, filas, frontends web e mobile e os clusters Kubernetes onde tudo roda.
 
 - Desenvolvo o **ChatLabel** na **Hubcon**, um SaaS de mensageria omnichannel de alta escala (.NET, React, Node.js, Go, k3s)
-- Trabalhando no **Facilitoo**, um planejador financeiro familiar baseado em Open Finance
+- Mantenho ferramentas open source e self-hosted, com destaque para o **[Facilitu](https://github.com/jonasbpa/facilitu)**, um app de finanças para famílias brasileiras
 - Disponível para **vagas remotas** e **projetos freelance**: [jonasbpa.dev](https://jonasbpa.dev/pt/) · [jbpa28@gmail.com](mailto:jbpa28@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jonasbpa/)
 
 #### Stack
@@ -19,4 +19,6 @@ Engenheiro full-stack de Curitiba, trabalhando com **TypeScript, .NET, infraestr
 
 #### Open source
 
-- [json-to-postgresql](https://github.com/jonasbpa/json-to-postgresql): importa coleções JSON para o PostgreSQL detectando os tipos das colunas
+- [Facilitu](https://github.com/jonasbpa/facilitu): finanças self-hosted para famílias brasileiras, com faturas do cartão, orçamentos, metas, previsão de fluxo de caixa e sincronização opcional via Open Finance com a Pluggy (NestJS, Prisma, PostgreSQL, React, Expo)
+- [orca-messenger-relay](https://github.com/jonasbpa/orca-messenger-relay): conecta Telegram e WhatsApp a um bot do Orca, encaminhando as mensagens autorizadas ao webhook e devolvendo as respostas, arquivos e perguntas do bot (NestJS, Go, whatsmeow)
+- [db-backup](https://github.com/jonasbpa/db-backup): container que faz backup de PostgreSQL, Redis, arquivos e buckets S3 para o R2 ou qualquer storage compatível com S3, criptografado com age e verificado após o upload
