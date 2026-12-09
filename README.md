@@ -10,7 +10,7 @@ Full-stack engineer from Curitiba, Brazil, working with **TypeScript, .NET, infr
 
 #### Stack
 
-**Backend:** NestJS · .NET · Node.js · Bun · Go · Python · Socket.IO · BullMQ · RabbitMQ  
+**Backend:** NestJS · .NET · Node.js · Bun · Go · Rust · Python · Socket.IO · BullMQ · RabbitMQ  
 **Frontend:** React · Vite · TanStack · Redux · React Native / Expo  
 **Data:** PostgreSQL · MariaDB · MongoDB · Redis · Prisma · TypeORM  
 **Infra:** Docker · Docker Swarm · Kubernetes / k3s · GitHub Actions · AWS · Azure · Oracle Cloud · Cloudflare  
