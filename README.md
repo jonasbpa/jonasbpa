@@ -19,7 +19,7 @@ Full-stack engineer from Curitiba, Brazil, working with **TypeScript, .NET, infr
 
 #### Open source
 
-- [Facilitu](https://github.com/jonasbpa/facilitu): self-hosted household finance for Brazilian families, with card bills, budgets, goals, cash flow forecasts and optional Open Finance sync through Pluggy (NestJS, Prisma, PostgreSQL, React, Expo)
+- <img src="assets/facilitu.svg" width="16" height="16" alt="" align="center"> [Facilitu](https://github.com/jonasbpa/facilitu): self-hosted household finance for Brazilian families, with card bills, budgets, goals, cash flow forecasts and optional Open Finance sync through Pluggy (NestJS, Prisma, PostgreSQL, React, Expo)
 - [orca-messenger-relay](https://github.com/jonasbpa/orca-messenger-relay): connects Telegram and WhatsApp to an Orca bot, forwarding allowed messages to its webhook and sending its replies, files and questions back (NestJS, Go, whatsmeow)
 - [db-backup](https://github.com/jonasbpa/db-backup): public multi-arch image on GHCR that backs up PostgreSQL, Redis, files and S3 buckets to Cloudflare R2, AWS S3, MinIO or a local directory, encrypted with age and verified after upload, with daily, weekly and monthly retention, restores and Healthchecks alerts
 - [json-to-postgresql](https://github.com/jonasbpa/json-to-postgresql) [![MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/jonasbpa/json-to-postgresql/blob/master/LICENSE): import JSON collections into PostgreSQL with auto-detected column types

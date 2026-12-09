@@ -19,7 +19,7 @@ Engenheiro full-stack de Curitiba, trabalhando com **TypeScript, .NET, infraestr
 
 #### Open source
 
-- [Facilitu](https://github.com/jonasbpa/facilitu): finanças self-hosted para famílias brasileiras, com faturas do cartão, orçamentos, metas, previsão de fluxo de caixa e sincronização opcional via Open Finance com a Pluggy (NestJS, Prisma, PostgreSQL, React, Expo)
+- <img src="assets/facilitu.svg" width="16" height="16" alt="" align="center"> [Facilitu](https://github.com/jonasbpa/facilitu): finanças self-hosted para famílias brasileiras, com faturas do cartão, orçamentos, metas, previsão de fluxo de caixa e sincronização opcional via Open Finance com a Pluggy (NestJS, Prisma, PostgreSQL, React, Expo)
 - [orca-messenger-relay](https://github.com/jonasbpa/orca-messenger-relay): conecta Telegram e WhatsApp a um bot do Orca, encaminhando as mensagens autorizadas ao webhook e devolvendo as respostas, arquivos e perguntas do bot (NestJS, Go, whatsmeow)
 - [db-backup](https://github.com/jonasbpa/db-backup): imagem pública multi-arquitetura no GHCR que faz backup de PostgreSQL, Redis, arquivos e buckets S3 para Cloudflare R2, AWS S3, MinIO ou um diretório local, criptografado com age e verificado após o upload, com retenção diária, semanal e mensal, restauração e alertas do Healthchecks
 - [json-to-postgresql](https://github.com/jonasbpa/json-to-postgresql) [![MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/jonasbpa/json-to-postgresql/blob/master/LICENSE): importa coleções JSON para o PostgreSQL detectando os tipos das colunas
